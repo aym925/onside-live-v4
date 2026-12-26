@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>خريطة الموقع — ONSIDE LIVE</title>
+    <meta name="description" content="خريطة موقع ONSIDE LIVE: كل الصفحات مع وصف قصير لكل واحدة." />
+    <meta name="theme-color" content="#F6F3EA" />
+    
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- ================= Topbar ================= -->
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <p class="topbar__note">ONSIDE LIVE — بث مباشر للمباريات والقنوات</p>
+        <p class="topbar__status">التطبيق شغّال — لا توجد مشاكل</p>
+        <a class="topbar__link" href="https://whatsapp.com/channel/0029VbBTqjrLikgGTf7YNq1h" target="_blank" rel="noopener">كلمة السر في قناة واتساب</a>
+      </div>
+    </div>
+
+    <!-- ================= Header ================= -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="ONSIDE LIVE — الصفحة الرئيسية">
+          <img class="brand__mark" src="assets/logo.svg" alt="" width="38" height="38" />
+          <span class="brand__name">ONSIDE <em>LIVE</em></span>
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+          <a href="index.html">الرئيسية</a>
+          <a href="guide.html">الدليل</a>
+          <a href="channels.html">القنوات</a>
+          <a href="tv.html">التلفاز</a>
+          <a href="install.html">التثبيت</a>
+          <a href="faq.html">الأسئلة</a>
+          <a href="support.html">الدعم</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="btn btn--primary btn--sm" href="https://www.mediafire.com/file/siplf4hnuibazk2/onside+live.apk/file" target="_blank" rel="noopener">
+            <i data-lucide="download" aria-hidden="true"></i>
+            تحميل التطبيق
+          </a>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="main-nav"
+            aria-label="فتح قائمة التنقل"
+          >
+            <i data-lucide="menu" class="icon-menu" aria-hidden="true"></i>
+            <i data-lucide="x" class="icon-close" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <!-- ================= Page Hero ================= -->
+      <section class="page-hero">
+        <div class="container page-hero__inner">
+          <nav class="crumbs" aria-label="مسار التنقل">
+            <a href="index.html">الرئيسية</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">خريطة الموقع</span>
+          </nav>
+          <span class="page-hero__kicker">خريطة الموقع</span>
+          <h1 class="page-title">كل صفحات <em>الموقع</em></h1>
+          <p class="page-lead">
+            تسع صفحات — من دليل الاستخدام إلى سجل التحديثات — مع وصف قصير لكل
+            واحدة.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="pages">
+        <div class="container">
+          <div class="sitemap" data-reveal>
+            <a class="sitemap__item" href="index.html">
+              <span class="sitemap__path">/</span>
+              <span class="sitemap__name">الرئيسية</span>
+              <span class="sitemap__desc">نظرة عامة على التطبيق: المزايا، اللقطات، السيرفرات، وكلمة السر.</span>
+            </a>
+            <a class="sitemap__item" href="guide.html">
+              <span class="sitemap__path">/guide</span>
+              <span class="sitemap__name">دليل الاستخدام</span>
+              <span class="sitemap__desc">شرح شاشات التطبيق: قائمة المباريات، بطاقة المباراة، المشغل، القنوات.</span>
+            </a>
+            <a class="sitemap__item" href="channels.html">
+              <span class="sitemap__path">/channels</span>
+              <span class="sitemap__name">القنوات</span>
+              <span class="sitemap__desc">القنوات الظاهرة في التطبيق مصنّفة: رياضية، أفلام ومسلسلات، وثائقية.</span>
+            </a>
+            <a class="sitemap__item" href="tv.html">
+              <span class="sitemap__path">/tv</span>
+              <span class="sitemap__name">التثبيت على التلفاز</span>
+              <span class="sitemap__desc">كود Downloader 4595718، خطوات التثبيت، وحلول المشاكل.</span>
+            </a>
+            <a class="sitemap__item" href="install.html">
+              <span class="sitemap__path">/install</span>
+              <span class="sitemap__name">التثبيت على الجوال</span>
+              <span class="sitemap__desc">تحميل APK، خطوات التثبيت، وحلول مشاكل التثبيت.</span>
+            </a>
+            <a class="sitemap__item" href="faq.html">
+              <span class="sitemap__path">/faq</span>
+              <span class="sitemap__name">الأسئلة الشائعة</span>
+              <span class="sitemap__desc">17 سؤالاً في التثبيت وكلمة السر والتشغيل والدعم.</span>
+            </a>
+            <a class="sitemap__item" href="support.html">
+              <span class="sitemap__path">/support</span>
+              <span class="sitemap__name">الدعم والمجتمع</span>
+              <span class="sitemap__desc">القنوات الرسمية، البلاغات، وآخر التحديثات.</span>
+            </a>
+            <a class="sitemap__item" href="updates.html">
+              <span class="sitemap__path">/updates</span>
+              <span class="sitemap__name">سجل التحديثات</span>
+              <span class="sitemap__desc">الإصدارات الجديدة وأي تغيير يخص التطبيق.</span>
+            </a>
+            <a class="sitemap__item" href="sitemap.html">
+              <span class="sitemap__path">/sitemap</span>
+              <span class="sitemap__name">خريطة الموقع</span>
+              <span class="sitemap__desc">كل صفحات الموقع مع وصف قصير لكل صفحة.</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CTA Band ================= -->
+      <section class="cta-band">
+        <div class="container cta-band__inner">
+          <div>
+            <h2>جاهز للمباراة القادمة؟</h2>
+            <p>حمّل ONSIDE LIVE، وخذ كلمة السر من قناة واتساب، وابدأ المشاهدة.</p>
+          </div>
+          <a class="btn btn--light btn--lg" href="https://www.mediafire.com/file/siplf4hnuibazk2/onside+live.apk/file" target="_blank" rel="noopener">
+            <i data-lucide="download" aria-hidden="true"></i>
+            تحميل التطبيق — APK
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ================= Footer ================= -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="ONSIDE LIVE — الصفحة الرئيسية">
+            <img class="brand__mark" src="assets/logo.svg" alt="" width="38" height="38" />
+            <span class="brand__name">ONSIDE <em>LIVE</em></span>
+          </a>
+          <p>
+            بث مباشر للمباريات، قنوات رياضية وترفيهية، وسيرفرات متعددة بجودة
+            عالية — على الجوال والتلفاز.
+          </p>
+        </div>
+
+        <nav class="footer-col" aria-label="الصفحات">
+          <h4>الصفحات</h4>
+          <ul>
+            <li><a href="guide.html">دليل الاستخدام</a></li>
+            <li><a href="channels.html">القنوات</a></li>
+            <li><a href="faq.html">الأسئلة الشائعة</a></li>
+            <li><a href="updates.html">سجل التحديثات</a></li>
+            <li><a href="sitemap.html">خريطة الموقع</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="التثبيت">
+          <h4>التثبيت</h4>
+          <ul>
+            <li><a href="install.html">التثبيت على الجوال</a></li>
+            <li><a href="tv.html">التثبيت على التلفاز</a></li>
+            <li><a href="https://www.mediafire.com/file/siplf4hnuibazk2/onside+live.apk/file" target="_blank" rel="noopener">تحميل التطبيق APK</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h4>تواصل معنا</h4>
+          <ul>
+            <li><a href="https://whatsapp.com/channel/0029VbBTqjrLikgGTf7YNq1h" target="_blank" rel="noopener">قناة واتساب الرسمية</a></li>
+            <li><a href="https://whatsapp.com/channel/0029VanpVGZ3rZZTFG4T142W" target="_blank" rel="noopener">القناة الاحتياطية</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61597388380389" target="_blank" rel="noopener">صفحة فيسبوك</a></li>
+            <li><a href="https://chat.whatsapp.com/GDGjkdUt7WYI2sMCzEIQqM?s=cl&p=a&iam=2" target="_blank" rel="noopener">مجموعة الدعم الفني</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© <span id="year">2026</span> ONSIDE LIVE — جميع الحقوق محفوظة.</p>
+        <p><a href="support.html">الدعم الفني</a></p>
+      </div>
+    </footer>
+
+    <!-- ================= Toast ================= -->
+    <div class="toast" id="toast" role="status" aria-live="polite">
+      <i data-lucide="check-circle-2" class="toast-icon-ok" aria-hidden="true"></i>
+      <i data-lucide="alert-circle" class="toast-icon-err" aria-hidden="true"></i>
+      <span class="toast-text"></span>
+    </div>
+
+    <button type="button" class="to-top" id="to-top" aria-label="العودة إلى الأعلى">
+      <i data-lucide="arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="https://unpkg.com/lucide@0.462.0/dist/umd/lucide.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

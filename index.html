@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ONSIDE LIVE — بث مباشر للمباريات والقنوات الرياضية</title>
+    <meta name="description" content="ONSIDE LIVE — تطبيق البث المباشر لمباريات اليوم والقنوات الرياضية والترفيهية. سيرفرات HD و SD بدون تقطيع، على الجوال والتلفاز. كلمة السر تُنشر في قناة واتساب الرسمية." />
+    <meta name="theme-color" content="#F6F3EA" />
+    
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- ================= Topbar ================= -->
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <p class="topbar__note">ONSIDE LIVE — بث مباشر للمباريات والقنوات</p>
+        <p class="topbar__status">التطبيق شغّال — لا توجد مشاكل</p>
+        <a class="topbar__link" href="https://whatsapp.com/channel/0029VbBTqjrLikgGTf7YNq1h" target="_blank" rel="noopener">كلمة السر في قناة واتساب</a>
+      </div>
+    </div>
+
+    <!-- ================= Header ================= -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="ONSIDE LIVE — الصفحة الرئيسية">
+          <img class="brand__mark" src="assets/logo.svg" alt="" width="38" height="38" />
+          <span class="brand__name">ONSIDE <em>LIVE</em></span>
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+          <a href="index.html" class="is-active">الرئيسية</a>
+          <a href="guide.html">الدليل</a>
+          <a href="channels.html">القنوات</a>
+          <a href="tv.html">التلفاز</a>
+          <a href="install.html">التثبيت</a>
+          <a href="faq.html">الأسئلة</a>
+          <a href="support.html">الدعم</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="btn btn--primary btn--sm" href="https://www.mediafire.com/file/siplf4hnuibazk2/onside+live.apk/file" target="_blank" rel="noopener">
+            <i data-lucide="download" aria-hidden="true"></i>
+            تحميل التطبيق
+          </a>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="main-nav"
+            aria-label="فتح قائمة التنقل"
+          >
+            <i data-lucide="menu" class="icon-menu" aria-hidden="true"></i>
+            <i data-lucide="x" class="icon-close" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <!-- ================= Hero ================= -->
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__main">
+            <span class="hero__pill">
+              <span class="status-pill__dot" aria-hidden="true"></span>
+              التطبيق شغّال — لا توجد مشاكل
+            </span>
+
+            <h1 class="hero__title">كل المباريات،<br /><em>على بُعد ضغطة.</em></h1>
+
+            <p class="hero__lead">
+              ONSIDE LIVE — بث مباشر لمباريات اليوم والقنوات الرياضية
+              والترفيهية، على الجوال والتلفاز.
+            </p>
+
+            <p class="hero__sub">
+              جدول مباريات مع القناة الناقلة واسم المعلق، وسيرفران لكل مباراة:
+              HD 1080p للإنترنت القوي و SD 360p للإنترنت الضعيف. وكلمة السر
+              تتجدد كل 24 ساعة وتُنشر في قناة واتساب الرسمية.
+            </p>
+
+            <div class="hero__actions">
+              <a
+                class="btn btn--primary btn--lg"
+                href="https://www.mediafire.com/file/siplf4hnuibazk2/onside+live.apk/file"
+                target="_blank"
+                rel="noopener"
+              >
+                <i data-lucide="download" aria-hidden="true"></i>
+                تحميل التطبيق — APK
+              </a>
+              <a class="btn btn--ghost btn--lg" href="tv.html">
+                <i data-lucide="tv" aria-hidden="true"></i>
+                التثبيت على التلفاز
+              </a>
+            </div>
+
+            <ul class="hero__facts">
+              <li class="fact">
+                <span class="fact__value">
+                  <strong class="fact__num" data-count="1080">1080</strong>
+                  <span class="fact__suffix">p</span>
+                </span>
+                <span class="fact__label">جودة HD العالية</span>
+              </li>
+              <li class="fact">
+                <span class="fact__value">
+                  <strong class="fact__num" data-count="360">360</strong>
+                  <span class="fact__suffix">p</span>
+                </span>
+                <span class="fact__label">جودة SD للإنترنت الضعيف</span>
+              </li>
+              <li class="fact">
+                <span class="fact__value">
+                  <strong class="fact__num" data-count="2">2</strong>
+                </span>
+                <span class="fact__label">سيرفران لكل مباراة</span>
+              </li>
+              <li class="fact">
+                <span class="fact__value">
+                  <strong class="fact__num" data-count="24">24</strong>
+                </span>
+                <span class="fact__label">ساعة دورة كلمة السر</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero__visual">
+            <div class="hero__panel">
+              <span class="hero__panel-label">ONSIDE LIVE</span>
+              <figure class="phone">
+                <div class="phone-screen shot" data-shot>
+                  <div class="shot-skeleton skeleton" aria-hidden="true"></div>
+                  <img
+                    class="shot-img"
+                    src="assets/screenshots/shot-upcoming.jpg"
+                    data-src="assets/screenshots/shot-upcoming.jpg"
+                    alt="قائمة المباريات في تطبيق ONSIDE LIVE: مباريات لم تبدأ بعد مع موعد كل مباراة والقناة الناقلة"
+                    width="576"
+                    height="1280"
+                    loading="eager"
+                  />
+                  <div class="shot-error state-error" hidden>
+                    <i data-lucide="image-off" aria-hidden="true"></i>
+                    <p>تعذّر تحميل اللقطة</p>
+                    <button type="button" class="btn btn--ghost btn--sm" data-retry>
+                      إعادة المحاولة
+                    </button>
+                  </div>
+                </div>
+              </figure>
+              <span class="hero__caption">قائمة المباريات — لم تبدأ بعد</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Quick start ================= -->
+      <section class="section" id="start">
+        <div class="container">
+          <header class="sec-head sec-head--center" data-reveal>
+            <span class="sec-kicker">ابدأ الآن</span>
+            <h2 class="sec-title">ثلاث خطوات <em>وتبدأ المشاهدة</em></h2>
+          </header>
+
+          <div class="quick-grid">
+            <article class="quick-card" data-reveal>
+              <h3>حمّل التطبيق</h3>
+              <p>
+                اضغط زر التحميل وثبّت ملف APK على جوالك، أو ثبّته على التلفاز
+                عبر كود Downloader.
+              </p>
+              <a class="link-arrow" href="install.html">
+                خطوات التثبيت
+                <i data-lucide="arrow-left" aria-hidden="true"></i>
+              </a>
+            </article>
+
+            <article class="quick-card" data-reveal>
+              <h3>خذ كلمة السر</h3>
+              <p>
+                تتجدّد كل 24 ساعة وتُنشر في قناة واتساب الرسمية — انسخها من آخر
+                منشور.
+              </p>
+              <a class="link-arrow" href="https://whatsapp.com/channel/0029VbBTqjrLikgGTf7YNq1h" target="_blank" rel="noopener">
+                افتح القناة
+                <i data-lucide="arrow-left" aria-hidden="true"></i>
+              </a>
+            </article>
+
+            <article class="quick-card" data-reveal>
+              <h3>شاهد المباراة</h3>
+              <p>
+                اختر المباراة، ثم السيرفر والجودة المناسبة لاتصالك — وابدأ
+                المشاهدة.
+              </p>
+              <a class="link-arrow" href="guide.html">
+                دليل الاستخدام
+                <i data-lucide="arrow-left" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Features ================= -->
+      <section class="section section--alt" id="features">
+        <div class="container">
+          <header class="sec-head" data-reveal>
+            <span class="sec-kicker">01 · المزايا</span>
+            <h2 class="sec-title">كل ما تحتاجه <em>لمتابعة المباراة</em></h2>
+            <p class="sec-lead">
+              واجهة عربية واضحة، جدول مباريات محدّث، وسيرفرات متعددة تختار منها
+              ما يناسب سرعة الإنترنت عندك.
+            </p>
+          </header>
+
+          <div class="features-grid">
+            <article class="feature-card" data-reveal>
+              <span class="feature-card__icon">
+                <i data-lucide="calendar-clock" aria-hidden="true"></i>
+              </span>
+              <h3>جدول مباريات مباشر</h3>
+              <p>مواعيد مباريات اليوم مع القناة الناقلة واسم المعلق، وتصنيف واضح لكل مباراة: جارية الآن، لم تبدأ بعد، أو انتهت.</p>
+            </article>
+            <article class="feature-card" data-reveal>
+              <span class="feature-card__icon">
+                <i data-lucide="layers" aria-hidden="true"></i>
+              </span>
+              <h3>سيرفران لكل مباراة</h3>
+              <p>السيرفر الأول والسيرفر الثاني — إذا كان الأول بطيئاً عندك، انتقل إلى الثاني بضغطة واحدة.</p>
+            </article>
+            <article class="feature-card" data-reveal>
+              <span class="feature-card__icon">
+                <i data-lucide="gauge" aria-hidden="true"></i>
+              </span>
+              <h3>جودتان: HD و SD</h3>
+              <p>HD 1080p للإنترنت القوي، و SD 360p للإنترنت الضعيف — اختر ما يناسب اتصالك من داخل المشغل.</p>
+            </article>
+            <article class="feature-card" data-reveal>
+              <span class="feature-card__icon">
+                <i data-lucide="play-circle" aria-hidden="true"></i>
+              </span>
+              <h3>مشغل سريع</h3>
+              <p>مشغل خفيف يبدأ التشغيل بسرعة، مع تحكم كامل بالصوت وجودة العرض.</p>
+            </article>
+            <article class="feature-card" data-reveal>
+              <span class="feature-card__icon">
+                <i data-lucide="tv" aria-hidden="true"></i>
+              </span>
+              <h3>قنوات رياضية وترفيهية</h3>
+              <p>beIN Sports بجميع نسخها، Netflix، Prime Video، OSN، Starzplay، National Geographic وغيرها.</p>
+            </article>
+            <article class="feature-card" data-reveal>
+              <span class="feature-card__icon">
+                <i data-lucide="monitor-smartphone" aria-hidden="true"></i>
+              </span>
+              <h3>جوال وتلفاز معاً</h3>
+              <p>نفس التطبيق ونفس القنوات على هاتفك وتلفازك. على التلفاز يُثبَّت عبر كود Downloader خلال دقيقة.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Screens ================= -->
+      <section class="section" id="screens">
+        <div class="container">
+          <header class="sec-head" data-reveal>
+            <span class="sec-kicker">02 · من داخل التطبيق</span>
+            <h2 class="sec-title">لقطات حقيقية <em>من الواجهة</em></h2>
+            <p class="sec-lead">
+              اضغط على أي لقطة لتكبيرها. هذه هي الشاشات التي ستراها بعد التثبيت:
+              قائمة القنوات، وقائمة المباريات، وحالة كل مباراة.
+            </p>
+          </header>
+
+          <div class="shots">
+            <button
+              type="button"
+              class="shot-card"
+              data-lightbox
+              data-full="assets/screenshots/shot-channels.jpg"
+              data-caption="قائمة القنوات — beIN Sports وNetflix وPrime Video وغيرها"
+            >
+              <span class="shot-card__frame">
+                <img
+                  class="shot-card__img"
+                  src="assets/screenshots/shot-channels.jpg"
+                  alt="قائمة القنوات في تطبيق ONSIDE LIVE"
+                  width="576"
+                  height="1280"
+                  loading="lazy"
+                />
+                <span class="shot-card__skeleton skeleton" aria-hidden="true"></span>
+                <span class="shot-card__error state-error" hidden>
+                  <i data-lucide="image-off" aria-hidden="true"></i>
+                  <span>تعذّر تحميل اللقطة</span>
+                </span>
+              </span>
+              <span class="shot-card__meta">
+                <span class="shot-card__title">قائمة القنوات</span>
+                <i data-lucide="maximize-2" aria-hidden="true"></i>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="shot-card"
+              data-lightbox
+              data-full="assets/screenshots/shot-matches.jpg"
+              data-caption="مباراة جارية الآن — النتيجة والقناة الناقلة واسم المعلق"
+            >
+              <span class="shot-card__frame">
+                <img
+                  class="shot-card__img"
+                  src="assets/screenshots/shot-matches.jpg"
+                  alt="مباراة جارية الآن في تطبيق ONSIDE LIVE"
+                  width="576"
+                  height="1280"
+                  loading="lazy"
+                />
+                <span class="shot-card__skeleton skeleton" aria-hidden="true"></span>
+                <span class="shot-card__error state-error" hidden>
+                  <i data-lucide="image-off" aria-hidden="true"></i>
+                  <span>تعذّر تحميل اللقطة</span>
+                </span>
+              </span>
+              <span class="shot-card__meta">
+                <span class="shot-card__title">مباراة جارية الآن</span>
+                <i data-lucide="maximize-2" aria-hidden="true"></i>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="shot-card"
+              data-lightbox
+              data-full="assets/screenshots/shot-upcoming.jpg"
+              data-caption="مباريات لم تبدأ بعد — موعد كل مباراة والقناة الناقلة"
+            >
+              <span class="shot-card__frame">
+                <img
+                  class="shot-card__img"
+                  src="assets/screenshots/shot-upcoming.jpg"
+                  alt="قائمة المباريات التي لم تبدأ بعد في تطبيق ONSIDE LIVE"
+                  width="576"
+                  height="1280"
+                  loading="lazy"
+                />
+                <span class="shot-card__skeleton skeleton" aria-hidden="true"></span>
+                <span class="shot-card__error state-error" hidden>
+                  <i data-lucide="image-off" aria-hidden="true"></i>
+                  <span>تعذّر تحميل اللقطة</span>
+                </span>
+              </span>
+              <span class="shot-card__meta">
+                <span class="shot-card__title">مباريات لم تبدأ بعد</span>
+                <i data-lucide="maximize-2" aria-hidden="true"></i>
+              </span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Match card ================= -->
+      <section class="section section--alt" id="match">
+        <div class="container">
+          <header class="sec-head" data-reveal>
+            <span class="sec-kicker">03 · بطاقة المباراة</span>
+            <h2 class="sec-title">هكذا تبدو المباراة <em>داخل التطبيق</em></h2>
+            <p class="sec-lead">
+              بطاقة واحدة تجمع كل ما تحتاجه قبل أن تضغط «تشغيل»: الفريقان،
+              النتيجة، حالة المباراة، القناة الناقلة، واسم المعلق.
+            </p>
+          </header>
+
+          <div class="showcase">
+            <div class="match-demo" data-reveal>
+              <article class="match-card" aria-label="نموذج بطاقة مباراة من التطبيق">
+                <header class="match-card__top">
+                  <span class="match-card__league">الدوري الإنجليزي</span>
+                  <span class="match-card__round">الجولة 17</span>
+                </header>
+
+                <div class="match-card__body">
+                  <div class="team">
+                    <span class="team__crest" aria-hidden="true">لي</span>
+                    <span class="team__name">ليدز يونايتد</span>
+                  </div>
+
+                  <div class="match-card__score">
+                    <span class="score">2 - 0</span>
+                    <span class="tag tag--live">جارية الآن</span>
+                  </div>
+
+                  <div class="team">
+                    <span class="team__crest" aria-hidden="true">أف</span>
+                    <span class="team__name">أستون فيلا</span>
+                  </div>
+                </div>
+
+                <footer class="match-card__foot">
+                  <span>
+                    <i data-lucide="tv" aria-hidden="true"></i>
+                    Onside SPORTS 1
+                  </span>
+                  <span>
+                    <i data-lucide="mic" aria-hidden="true"></i>
+                    أحمد البلوشي
+                  </span>
+                </footer>
+              </article>
+
+              <div class="server-demo" aria-hidden="true">
+                <span class="server-btn">
+                  <i data-lucide="server" aria-hidden="true"></i>
+                  السيرفر الأول
+                </span>
+                <span class="server-btn">
+                  <i data-lucide="server" aria-hidden="true"></i>
+                  السيرفر الثاني
+                </span>
+              </div>
+            </div>
+
+            <ul class="showcase__notes" data-reveal>
+              <li>
+                <span class="showcase__n" aria-hidden="true">1</span>
+                <div>
+                  <strong>الفريقان والنتيجة</strong>
+                  <p>
+                    النتيجة تتحدّث أثناء المباراة، وحالة المباراة تظهر بشارة
+                    واضحة: جارية الآن، لم تبدأ بعد، أو انتهت.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="showcase__n" aria-hidden="true">2</span>
+                <div>
+                  <strong>القناة الناقلة والمعلق</strong>
+                  <p>
+                    تعرف من أي قناة تُنقل المباراة ومن يعلّق عليها قبل أن تفتح
+                    البث.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="showcase__n" aria-hidden="true">3</span>
+                <div>
+                  <strong>السيرفر الأول أو الثاني</strong>
+                  <p>
+                    إذا كان السيرفر الأول بطيئاً عندك، انتقل إلى الثاني بضغطة
+                    واحدة دون مغادرة المباراة.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="showcase__n" aria-hidden="true">4</span>
+                <div>
+                  <strong>تصفية فورية</strong>
+                  <p>
+                    من أعلى القائمة: اعرض المباريات الجارية الآن فقط، أو التي لم
+                    تبدأ بعد، أو المنتهية.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Servers ================= -->
+      <section class="section" id="servers">
+        <div class="container">
+          <header class="sec-head" data-reveal>
+            <span class="sec-kicker">04 · السيرفرات</span>
+            <h2 class="sec-title">جودتان، <em>لتناسب كل اتصال</em></h2>
+            <p class="sec-lead">
+              لا تحتاج إنترنت سريعاً لتتابع المباراة. اختر الجودة التي تناسب
+              اتصالك من داخل المشغل.
+            </p>
+          </header>
+
+          <div class="compare-grid">
+            <article class="compare-card compare-card--hd" data-reveal>
+              <span class="compare-card__label">
+                <i data-lucide="sparkles" aria-hidden="true"></i>
+                الجودة العالية
+              </span>
+              <span class="compare-card__big">HD 1080p</span>
+              <h3>للاتصال القوي</h3>
+              <p>
+                صورة نقية وتفاصيل واضحة على الشاشات الكبيرة. الأفضل إن كان
+                الإنترنت عندك سريعاً ومستقراً.
+              </p>
+              <ul class="compare-card__list">
+                <li>
+                  <i data-lucide="check" aria-hidden="true"></i>
+                  صورة أوضح على التلفاز والجوال
+                </li>
+                <li>
+                  <i data-lucide="check" aria-hidden="true"></i>
+                  يستهلك بيانات أكثر
+                </li>
+                <li>
+                  <i data-lucide="check" aria-hidden="true"></i>
+                  يحتاج اتصالاً مستقراً
+                </li>
+              </ul>
+            </article>
+
+            <article class="compare-card" data-reveal>
+              <span class="compare-card__label">
+                <i data-lucide="gauge" aria-hidden="true"></i>
+                الجودة الاقتصادية
+              </span>
+              <span class="compare-card__big">SD 360p</span>
+              <h3>للاتصال الضعيف</h3>
+              <p>
+                تشغيل أسرع واستهلاك أقل للبيانات، مناسب للشبكات الضعيفة أو عند
+                انقطاع البث في الجودة العالية.
+              </p>
+              <ul class="compare-card__list">
+                <li>
+                  <i data-lucide="check" aria-hidden="true"></i>
+                  يبدأ التشغيل بسرعة
+                </li>
+                <li>
+                  <i data-lucide="check" aria-hidden="true"></i>
+                  يستهلك بيانات أقل
+                </li>
+                <li>
+                  <i data-lucide="check" aria-hidden="true"></i>
+                  بديل سريع عند التقطيع
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Password gate ================= -->
+      <section class="section section--alt" id="password">
+        <div class="container">
+          <div class="gate" data-reveal>
+            <div class="gate__copy">
+              <span class="sec-kicker">05 · كلمة السر</span>
+              <h2 class="gate__title">كلمة السر <em>تُنشر في قناة واتساب</em></h2>
+              <p class="sec-lead">
+                لا نعرض كلمة السر على الموقع. تتغيّر كل 24 ساعة وتُنشر في قناة
+                واتساب الرسمية فقط — ادخل القناة وستجدها في آخر منشور.
+              </p>
+
+              <ol class="gate__steps">
+                <li>افتح قناة واتساب الرسمية من الزر أدناه.</li>
+                <li>اقرأ آخر منشور في القناة — فيه كلمة السر الحالية.</li>
+                <li>انسخ كلمة السر وأدخلها داخل التطبيق.</li>
+              </ol>
+
+              <div class="gate__actions">
+                <a
+                  class="btn btn--light btn--lg"
+                  href="https://whatsapp.com/channel/0029VbBTqjrLikgGTf7YNq1h"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <i data-lucide="message-circle" aria-hidden="true"></i>
+                  افتح قناة واتساب الرسمية
+                </a>
+                <a
+                  class="btn btn--outline-light btn--lg"
+                  href="https://whatsapp.com/channel/0029VanpVGZ3rZZTFG4T142W"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  القناة الاحتياطية
+                </a>
+              </div>
+
+              <p class="gate__note">
+                <i data-lucide="info" aria-hidden="true"></i>
+                إذا لم تُفتح القناة الأساسية، استخدم القناة الاحتياطية.
+              </p>
+            </div>
+
+            <aside class="gate__seal" aria-label="كلمة السر غير منشورة على الموقع">
+              <span class="gate__seal-icon">
+                <i data-lucide="lock" aria-hidden="true"></i>
+              </span>
+              <p>كلمة السر غير منشورة هنا</p>
+              <small>تتجدد كل 24 ساعة — مكانها: قناة واتساب الرسمية</small>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Channels ================= -->
+      <section class="section" id="channels">
+        <div class="container">
+          <header class="sec-head" data-reveal>
+            <span class="sec-kicker">06 · القنوات</span>
+            <h2 class="sec-title">قنوات رياضية وترفيهية <em>في مكان واحد</em></h2>
+            <p class="sec-lead">
+              من قائمة القنوات داخل التطبيق — وتُضاف قنوات جديدة باستمرار.
+            </p>
+          </header>
+
+          <ul class="chips" data-reveal>
+            <li>beIN Sports 1</li>
+            <li>beIN Sports 2</li>
+            <li>beIN Sports 3</li>
+            <li>beIN Sports 4</li>
+            <li>beIN Sports 5</li>
+            <li>beIN Sports 6</li>
+            <li>beIN Sports 7</li>
+            <li>beIN Sports 8</li>
+            <li>beIN Sports 9</li>
+            <li>beIN Sports الأخبارية</li>
+            <li>beIN Movies 1</li>
+            <li>Netflix 1</li>
+            <li>Netflix 2</li>
+            <li>Prime Video</li>
+            <li>Prime Action</li>
+            <li>OSN</li>
+            <li>Starzplay</li>
+            <li>National Geographic</li>
+            <li>Discovery</li>
+            <li>Arryadia</li>
+          </ul>
+
+          <p style="margin-top: var(--space-5)">
+            <a class="link-arrow" href="channels.html">
+              صفحة القنوات الكاملة
+              <i data-lucide="arrow-left" aria-hidden="true"></i>
+            </a>
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= FAQ preview ================= -->
+      <section class="section section--alt" id="faq">
+        <div class="container">
+          <header class="sec-head" data-reveal>
+            <span class="sec-kicker">07 · الأسئلة الشائعة</span>
+            <h2 class="sec-title">أسئلة <em>يسألها الجميع</em></h2>
+            <p class="sec-lead">
+              كل الأسئلة المتكررة — التثبيت، كلمة السر، التشغيل، والدعم — في
+              صفحة الأسئلة الكاملة.
+            </p>
+          </header>
+
+          <div class="faq" data-reveal>
+            <details>
+              <summary>
+                أين أجد كلمة السر؟
+                <i data-lucide="chevron-down" aria-hidden="true"></i>
+              </summary>
+              <div class="faq__body">
+                كلمة السر تُنشر في
+                <a
+                  href="https://whatsapp.com/channel/0029VbBTqjrLikgGTf7YNq1h"
+                  target="_blank"
+                  rel="noopener"
+                  >قناة واتساب الرسمية</a
+                >، وتجدها في آخر منشور. إذا لم تُفتح القناة الأساسية استخدم
+                <a
+                  href="https://whatsapp.com/channel/0029VanpVGZ3rZZTFG4T142W"
+                  target="_blank"
+                  rel="noopener"
+                  >القناة الاحتياطية</a
+                >.
+              </div>
+            </details>
+
+            <details>
+              <summary>
+                لماذا لا تُعرض كلمة السر على الموقع؟
+                <i data-lucide="chevron-down" aria-hidden="true"></i>
+              </summary>
+              <div class="faq__body">
+                لأنها تتغيّر كل 24 ساعة. نشرها في مكان واحد فقط — قناة واتساب —
+                يضمن أنك تحصل دائماً على الكلمة الصحيحة، وأنك تعرف فوراً متى
+                تغيّرت.
+              </div>
+            </details>
+
+            <details>
+              <summary>
+                ما الفرق بين سيرفر HD و SD؟
+                <i data-lucide="chevron-down" aria-hidden="true"></i>
+              </summary>
+              <div class="faq__body">
+                HD 1080p تعطيك صورة أوضح لكنها تحتاج إنترنت قوياً ومستقراً، أما
+                SD 360p فتستهلك بيانات أقل وتبدأ أسرع وتناسب الشبكات الضعيفة.
+                يمكنك التبديل بينهما من داخل المشغل.
+              </div>
+            </details>
+
+            <details>
+              <summary>
+                كيف أثبّت التطبيق على التلفاز؟
+                <i data-lucide="chevron-down" aria-hidden="true"></i>
+              </summary>
+              <div class="faq__body">
+                عبر تطبيق Downloader: افتحه على التلفاز، اكتب كود التطبيق
+                4595718، ثم اضغط Download و Install. الخطوات كاملة في
+                <a href="tv.html">صفحة التلفاز</a>.
+              </div>
+            </details>
+          </div>
+
+          <p style="margin-top: var(--space-6)">
+            <a class="link-arrow" href="faq.html">
+              كل الأسئلة الشائعة
+              <i data-lucide="arrow-left" aria-hidden="true"></i>
+            </a>
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= Explore ================= -->
+      <section class="section" id="explore">
+        <div class="container">
+          <header class="sec-head" data-reveal>
+            <span class="sec-kicker">استكشف الموقع</span>
+            <h2 class="sec-title">صفحات <em>تستحق الزيارة</em></h2>
+          </header>
+
+          <div class="explore">
+            <a class="explore__item" href="guide.html">
+              <span class="explore__icon">
+                <i data-lucide="book-open" aria-hidden="true"></i>
+              </span>
+              <span class="explore__name">دليل الاستخدام</span>
+              <span class="explore__desc">قائمة المباريات، المشغل، السيرفرات، القنوات</span>
+            </a>
+            <a class="explore__item" href="channels.html">
+              <span class="explore__icon">
+                <i data-lucide="list-video" aria-hidden="true"></i>
+              </span>
+              <span class="explore__name">القنوات</span>
+              <span class="explore__desc">القنوات الظاهرة داخل التطبيق، مصنّفة</span>
+            </a>
+            <a class="explore__item" href="tv.html">
+              <span class="explore__icon">
+                <i data-lucide="tv" aria-hidden="true"></i>
+              </span>
+              <span class="explore__name">التلفاز</span>
+              <span class="explore__desc">كود Downloader وخطوات التثبيت</span>
+            </a>
+            <a class="explore__item" href="install.html">
+              <span class="explore__icon">
+                <i data-lucide="smartphone" aria-hidden="true"></i>
+              </span>
+              <span class="explore__name">التثبيت على الجوال</span>
+              <span class="explore__desc">ملف APK والخطوات</span>
+            </a>
+            <a class="explore__item" href="faq.html">
+              <span class="explore__icon">
+                <i data-lucide="circle-help" aria-hidden="true"></i>
+              </span>
+              <span class="explore__name">الأسئلة الشائعة</span>
+              <span class="explore__desc">كل الأسئلة المتكررة</span>
+            </a>
+            <a class="explore__item" href="support.html">
+              <span class="explore__icon">
+                <i data-lucide="life-buoy" aria-hidden="true"></i>
+              </span>
+              <span class="explore__name">الدعم والمجتمع</span>
+              <span class="explore__desc">القنوات الرسمية والبلاغات</span>
+            </a>
+            <a class="explore__item" href="updates.html">
+              <span class="explore__icon">
+                <i data-lucide="history" aria-hidden="true"></i>
+              </span>
+              <span class="explore__name">سجل التحديثات</span>
+              <span class="explore__desc">الإصدارات الجديدة</span>
+            </a>
+            <a class="explore__item" href="sitemap.html">
+              <span class="explore__icon">
+                <i data-lucide="map" aria-hidden="true"></i>
+              </span>
+              <span class="explore__name">خريطة الموقع</span>
+              <span class="explore__desc">كل صفحات الموقع</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CTA Band ================= -->
+      <section class="cta-band">
+        <div class="container cta-band__inner">
+          <div>
+            <h2>جاهز للمباراة القادمة؟</h2>
+            <p>
+              حمّل ONSIDE LIVE الآن، وأدخل كلمة السر من قناة واتساب — وتبدأ
+              المشاهدة.
+            </p>
+          </div>
+          <a
+            class="btn btn--light btn--lg"
+            href="https://www.mediafire.com/file/siplf4hnuibazk2/onside+live.apk/file"
+            target="_blank"
+            rel="noopener"
+          >
+            <i data-lucide="download" aria-hidden="true"></i>
+            تحميل التطبيق — APK
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ================= Footer ================= -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="ONSIDE LIVE — الصفحة الرئيسية">
+            <img class="brand__mark" src="assets/logo.svg" alt="" width="38" height="38" />
+            <span class="brand__name">ONSIDE <em>LIVE</em></span>
+          </a>
+          <p>
+            بث مباشر للمباريات، قنوات رياضية وترفيهية، وسيرفرات متعددة بجودة
+            عالية — على الجوال والتلفاز.
+          </p>
+        </div>
+
+        <nav class="footer-col" aria-label="الصفحات">
+          <h4>الصفحات</h4>
+          <ul>
+            <li><a href="guide.html">دليل الاستخدام</a></li>
+            <li><a href="channels.html">القنوات</a></li>
+            <li><a href="faq.html">الأسئلة الشائعة</a></li>
+            <li><a href="updates.html">سجل التحديثات</a></li>
+            <li><a href="sitemap.html">خريطة الموقع</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="التثبيت">
+          <h4>التثبيت</h4>
+          <ul>
+            <li><a href="install.html">التثبيت على الجوال</a></li>
+            <li><a href="tv.html">التثبيت على التلفاز</a></li>
+            <li><a href="https://www.mediafire.com/file/siplf4hnuibazk2/onside+live.apk/file" target="_blank" rel="noopener">تحميل التطبيق APK</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h4>تواصل معنا</h4>
+          <ul>
+            <li><a href="https://whatsapp.com/channel/0029VbBTqjrLikgGTf7YNq1h" target="_blank" rel="noopener">قناة واتساب الرسمية</a></li>
+            <li><a href="https://whatsapp.com/channel/0029VanpVGZ3rZZTFG4T142W" target="_blank" rel="noopener">القناة الاحتياطية</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61597388380389" target="_blank" rel="noopener">صفحة فيسبوك</a></li>
+            <li><a href="https://chat.whatsapp.com/GDGjkdUt7WYI2sMCzEIQqM?s=cl&p=a&iam=2" target="_blank" rel="noopener">مجموعة الدعم الفني</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© <span id="year">2026</span> ONSIDE LIVE — جميع الحقوق محفوظة.</p>
+        <p><a href="support.html">الدعم الفني</a></p>
+      </div>
+    </footer>
+
+    <!-- ================= Toast ================= -->
+    <div class="toast" id="toast" role="status" aria-live="polite">
+      <i data-lucide="check-circle-2" class="toast-icon-ok" aria-hidden="true"></i>
+      <i data-lucide="alert-circle" class="toast-icon-err" aria-hidden="true"></i>
+      <span class="toast-text"></span>
+    </div>
+
+    <button type="button" class="to-top" id="to-top" aria-label="العودة إلى الأعلى">
+      <i data-lucide="arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- ================= Lightbox ================= -->
+    <div class="lightbox" id="lightbox" hidden>
+      <div class="lightbox__backdrop" data-lightbox-close></div>
+      <figure class="lightbox__figure">
+        <img id="lightbox-img" src="" alt="" />
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+      <button type="button" class="lightbox__close" data-lightbox-close aria-label="إغلاق">
+        <i data-lucide="x" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <script src="https://unpkg.com/lucide@0.462.0/dist/umd/lucide.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/lightbox.js"></script>
+    <script src="js/stats.js"></script>
+  </body>
+</html>
